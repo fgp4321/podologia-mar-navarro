@@ -39,6 +39,7 @@ export const negocio = {
     email: 'podmarvic@gmail.com',
     colegio: 'Ilustre Colegio Oficial de Podología de la Comunidad Valenciana (ICOPCV)',
     titulo: 'Diplomatura en Podología',
+    universidad: 'Universidad Miguel Hernández de Elche',
     tituloExpedidoEn: 'España',
   },
   /** Proveedor de alojamiento previsto. Si cambia, basta con editar estos tres datos. */
