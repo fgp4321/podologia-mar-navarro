@@ -34,7 +34,7 @@ src/
   components/            Cabecera, Portada, Servicios, SobreMar, Consulta, Contacto, Pie…
   config/
     negocio.ts           Teléfono, dirección, horario, enlaces y datos del titular
-    site-url.mjs         Dominio del sitio (PENDIENTE de confirmar)
+    site-url.mjs         Dominio del sitio (www.podologiamarnavarro.es)
   i18n/
     es.ts                Todos los textos de la web en castellano
     index.ts             Registro de idiomas
@@ -90,7 +90,7 @@ Las cabeceras de seguridad y de caché están en `vercel.json`.
 
 ## Antes de publicar
 
-- [ ] Confirmar el dominio en `src/config/site-url.mjs`.
+- [x] Dominio `www.podologiamarnavarro.es` configurado en Vercel y en `src/config/site-url.mjs` (la versión sin `www` redirige a `www`).
 - [ ] Confirmar el plan de Vercel (ver nota en «Despliegue»).
 - [ ] Comprobar que no queda nada marcado como PENDIENTE (`npm run pendientes`).
 - [ ] Revisión de los textos legales por un profesional (son un borrador técnico, no asesoramiento jurídico).
