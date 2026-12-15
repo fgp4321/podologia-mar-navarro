@@ -116,6 +116,20 @@ export const es = {
         tratamientos: ['Infiltraciones de colágeno', 'Infiltraciones de corticoides'],
       },
       {
+        id: 'ondas-choque',
+        icono: 'ondasChoque',
+        titulo: 'Tratamiento con ondas de choque',
+        texto:
+          'Las ondas de choque mejoran la circulación, ayudan a disolver microcalcificaciones, reducen el dolor y favorecen la regeneración del tejido.',
+        tratamientos: [
+          'Fascitis plantar',
+          'Espolón calcáneo',
+          'Tendinitis',
+          'Metatarsalgia',
+          'Otras lesiones inflamatorias',
+        ],
+      },
+      {
         id: 'especificos',
         icono: 'especificos',
         titulo: 'Tratamientos específicos',
